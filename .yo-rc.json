@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.18.0",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "sticky-panel",
+    "libraryId": "861e37bf-a708-4c2a-b797-73a1d4e4aff0",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "sticky panel",
+    "solutionShortDescription": "sticky panel description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

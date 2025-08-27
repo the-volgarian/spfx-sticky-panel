@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "sticky-panel-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/stickyPanel/StickyPanelWebPart.js",
+          "manifest": "./src/webparts/stickyPanel/StickyPanelWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "StickyPanelWebPartStrings": "lib/webparts/stickyPanel/loc/{locale}.js"
+  }
+}
